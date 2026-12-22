@@ -2,7 +2,7 @@
 
 ## Sobre mí
 
-Soy estudiante de Ingeniería Informática en la USC. Me gusta aprender cómo funcionan las cosas por dentro y ponerlo en práctica Aquí iré subiendo lo que haga durante la carrera y en mi tiempo libre.
+Soy estudiante de Ingeniería Informática en la USC. Me gusta aprender cómo funcionan las cosas por dentro y ponerlo en práctica. Aquí iré subiendo lo que haga durante la carrera y en mi tiempo libre.
 
 [LinkedIn](https://www.linkedin.com/in/manuel-fern%C3%A1ndez-gasalla-3423323aa/)
 ## Tecnologías
@@ -23,6 +23,8 @@ Soy estudiante de Ingeniería Informática en la USC. Me gusta aprender cómo fu
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/unity/white">
     <img src="https://cdn.simpleicons.org/unity/black" alt="Unity" title="Unity" width="40" height="40">
   </picture>
+  <img src="https://cdn.simpleicons.org/burpsuite" alt="Burp Suite" title="Burp Suite" width="40" height="40">
+  
 </p>
 
 ## Proyectos
